@@ -1,9 +1,9 @@
 [project]
-name = "yt-mcp-agent"
+name = "iflow-mcp_shawhint-yt-mcp-agent"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.11"
 dependencies = [
     "ipykernel>=6.30.1",
     "ipywidgets>=8.1.7",
@@ -14,3 +14,13 @@ dependencies = [
     "python-dotenv>=1.1.1",
     "youtube-transcript-api>=1.2.2",
 ]
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[project.scripts]
+yt-mcp = "mcp_server.yt_mcp:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
